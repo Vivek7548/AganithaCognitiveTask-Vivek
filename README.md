@@ -1,14 +1,3 @@
-
-
-````md
-<h1 align="center">🌌 Weather Now</h1>
-<p align="center">
-A modern aurora-themed weather dashboard built with <strong>React · Vite · TailwindCSS</strong><br/>
-Live weather · Hourly snapshots · Atmospheric insights — powered by <strong>Open-Meteo APIs</strong>
-</p>
-
----
-
 ## 🎯 Live Demo
 🔗 https://d9fnf7-5173.csb.app/
 
