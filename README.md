@@ -1,159 +1,150 @@
 
 
-# 🌌 Weather Now
+````md
+<h1 align="center">🌌 Weather Now</h1>
+<p align="center">
+A modern aurora-themed weather dashboard built with <strong>React · Vite · TailwindCSS</strong><br/>
+Live weather · Hourly snapshots · Atmospheric insights — powered by <strong>Open-Meteo APIs</strong>
+</p>
 
-A modern, **aurora-themed weather dashboard** powered by **React, Vite, and Tailwind CSS**.
-Search any city worldwide to view **live weather**, **hourly snapshots**, and **daily stats** using the **Open-Meteo APIs**.
+---
+
+## 🎯 Live Demo
+🔗 https://d9fnf7-5173.csb.app/
+
+📂 GitHub Repo  
+🔗 https://github.com/Vivek7548/AganithaCognitiveTask-Vivek
 
 ---
 
 ## ✨ Features
 
-✅ **City Search**
-
-* Instant location lookup with curated quick-pick suggestions
-* Accurate GPS-based geocoding
-
-✅ **Live Conditions**
-
-* Cinematic hero layout with:
-
-  * Temperature
-  * Weather description
-  * Wind speed & direction
-
-✅ **Hourly Forecast**
-
-* 4-slot forecast strip with icons and short status text
-
-✅ **Atmospheric Stats**
-
-* Glassmorphism info panel with:
-
-  * Humidity
-  * Cloud cover
-  * Daily high & low
-
-✅ **Dynamic UI**
-
-* The background imagery & gradient adapt to weather codes in real time
+| Category | Description |
+|---------|-------------|
+| 🌍 City Search | Instant lookup · Quick-pick popular cities · GPS-accurate geocoding |
+| 🌡 Live Conditions | Temperature · Weather icons · Wind speed & direction |
+| ⏱ Hourly Forecast | 4-slot upcoming weather preview |
+| 📊 Atmospheric Stats | Humidity · Cloud cover · Daily highs/lows |
+| 🎨 Dynamic UI | Aurora gradients + cinematic weather images |
 
 ---
 
 ## 🧰 Tech Stack
 
-| Category    | Technology                                           |
-| ----------- | ---------------------------------------------------- |
-| Framework   | React 19 + Vite 7                                    |
-| Styling     | Tailwind CSS 3.4 (Custom animations + glassmorphism) |
-| HTTP Client | Axios                                                |
-| Tooling     | ESLint 9 (React Hooks), PostCSS, Autoprefixer        |
+| Layer | Technology |
+|------|------------|
+| Framework | React 19 + Vite 7 |
+| Styling | Tailwind CSS 3.4 (glassmorphism + custom animations) |
+| Data APIs | Open-Meteo Weather + Geocoding APIs |
+| HTTP Client | Axios |
+| Tooling | PostCSS · Autoprefixer · ESLint 9 |
 
 ---
 
-## ✅ Prerequisites
+## ✅ Requirements
 
-| Requirement | Version |
-| ----------- | ------- |
-| Node.js     | v18+    |
-| npm         | v10+    |
+| Software | Version |
+|----------|--------|
+| Node.js | v18+ |
+| npm | v10+ |
 
-🚫 No API keys needed — Open-Meteo is a **public API**.
+🚫 No API keys required — completely free API!
 
 ---
 
 ## 🚀 Getting Started
 
-1️⃣ Clone Repository
-
+### 1️⃣ Clone the repository
 ```bash
-git clone <repository-url>
-cd weather-now
-```
+git clone https://github.com/Vivek7548/AganithaCognitiveTask-Vivek.git
+cd AganithaCognitiveTask-Vivek/weather-now
+````
 
-2️⃣ Install Dependencies
+### 2️⃣ Install dependencies
 
 ```bash
 npm install
 ```
 
----
-
-## 🧑‍💻 Development Workflow
-
-Start Local Dev Server
+### 3️⃣ Start development server
 
 ```bash
 npm run dev
 ```
 
-Open in Browser:
-👉 [http://localhost:5173](http://localhost:5173)
-
-🛠 Changes refresh instantly via **Vite HMR**.
+Then open 👉 [http://localhost:5173](http://localhost:5173)
 
 ---
 
-## ✅ Code Quality Commands
+## 🛠 Build & Run Production
 
-| Action                | Command           |
-| --------------------- | ----------------- |
-| Lint check            | `npm run lint`    |
-| Build for production  | `npm run build`   |
-| Preview build locally | `npm run preview` |
-
-> ✅ Always lint + build before committing or submitting
+```bash
+npm run build
+npm run preview
+```
 
 ---
 
 ## 🌍 Deployment Options
 
-You may deploy via:
+✅ CodeSandbox (Current Live Host)
+✅ StackBlitz
+✅ Vercel / Netlify (optional showcase)
 
-* CodeSandbox → GitHub Import
-* StackBlitz → GitHub Import
+📌 Steps followed:
 
-📌 Steps:
-
-1. Push code to GitHub (`main` branch recommended)
-2. Import repo into chosen platform
-3. Validate live deployment works properly
-4. Capture/share final live URL
-
----
-
-## 📝 Submission Checklist
-
-Before submitting, ensure you provide:
-
-✅ AI Collaboration Link
-✅ GitHub Repository (Public)
-✅ Live Deployment URL
-✅ Lint + Build successful locally
-✅ Submitted within 7-day deadline
+1. Code pushed to GitHub
+2. Imported into CodeSandbox
+3. Validated & deployed live
+4. URL shared above ✅
 
 ---
 
-## 🔗 Useful Resources
+## ✅ Submission Checklist
 
-* 🌍 Geocoding API
-  [https://geocoding-api.open-meteo.com](https://geocoding-api.open-meteo.com)
-* 🌦 Forecast API
-  [https://api.open-meteo.com](https://api.open-meteo.com)
-* 🎨 Tailwind CSS Docs
-  [https://tailwindcss.com/docs](https://tailwindcss.com/docs)
-
----
-
-## 📌 License
-
-This project is for educational and portfolio use. Modify and improve freely.
+| Requirement                     | Status |
+| ------------------------------- | :----: |
+| AI collaboration (ChatGPT link) |    ✅   |
+| GitHub source code              |    ✅   |
+| Live deployment URL             |    ✅   |
+| README with instructions        |    ✅   |
+| Delivered within deadline       |    ✅   |
 
 ---
 
-If you'd like, I can also:
-✅ Add screenshots & UI preview section
-✅ Include a contributors section
-✅ Provide badges (version, license, live status, tech stack)
-✅ Help you upload + format this directly in GitHub
+## 📸 UI Preview
+
+### 🏔️ Home Screen — Live Weather View
+
+<img src="./public/assets/screenshots/weather-home.png" width="700"/>
+
+### 🔍 Search & Forecast View
+
+<img src="./public/assets/screenshots/weather-search.png" width="700"/>
+
+---
+
+## 🔗 Helpful Docs
+
+* 🌍 Weather API → [https://api.open-meteo.com](https://api.open-meteo.com)
+* 📌 Geocoding API → [https://geocoding-api.open-meteo.com](https://geocoding-api.open-meteo.com)
+* 🎨 Tailwind CSS → [https://tailwindcss.com/docs](https://tailwindcss.com/docs)
+
+---
+
+## 📄 License
+
+For educational and portfolio purposes — feel free to modify.
+
+---
+
+### ✨ Author
+
+👨‍💻 Vivek Deshmukh
+Frontend Developer — Passionate about clean UI & user-focused experiences ✨
+
+---
+
+
+
 
